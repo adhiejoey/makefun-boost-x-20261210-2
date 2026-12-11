@@ -158,6 +158,5 @@ rewards. Read `AGENT.md` for the one-page version of the task.
 ## Status
 
 Entry built 11 Dec 2026 (Boost-X daily, slug `boost-x-daily-20261210-2000`, deadline 12 Dec 2026 03:00 WIB).
-`POSTS.json` still holds the starter placeholder — the parent fills in the final post addresses after the user posts
-from their phone. Do not submit this commit as-is. Rehearsal verified locally: `mkdir -p out &&
+`POSTS.json` names the four final public quote posts from @WrJoey. Rehearsal verified locally: `mkdir -p out &&
 MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts` exits 0 and `out/POSTS.json` matches the repo file byte for byte.
